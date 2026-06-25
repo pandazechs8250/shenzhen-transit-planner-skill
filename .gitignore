@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+assets/data/*.sqlite
+assets/data/*.sqlite-*
+assets/data/*.db
+assets/data/*.db-*

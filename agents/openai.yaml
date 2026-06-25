@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shenzhen Transit Planner"
+  short_description: "Plan Shenzhen metro and bus transfers from local transit data."
+  default_prompt: "Plan the fastest Shenzhen public transit route from Futian Station to Shenzhen Bay Park at 8:30 tomorrow."
